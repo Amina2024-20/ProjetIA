@@ -1,0 +1,17 @@
+# Environnement virtuel Python
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints (fichiers de sauvegarde automatique)
+.ipynb_checkpoints/
+
+# Fichiers système Windows
+Thumbs.db
+.DS_Store
+
+# Fichiers temporaires
+*.tmp
+*.log
